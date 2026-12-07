@@ -1,0 +1,105 @@
+{
+  "aciklama": "Harita Motoru Dışsallaştırılmış Kaynak Kuralları Tablosu. Kaynak tipleri ve miktarları kod içine gömülmemiştir; bu tablodan okunur. Hem oyunun mevcut 8 kaynağını (4 açık, 4 gizli) hem de önceki üreteç uyumluluk eşleştirmesini içerir.",
+  "aktif_sema": "oyun_mevcut_liste",
+  "onceki_uretec_eslestirme": {
+    "bereketli_ova": "tarim",
+    "balikcilik": "balikcilik",
+    "kereste": "kereste",
+    "tas_ocagi": "tas",
+    "demir": "demir",
+    "tuz": "tuz",
+    "gumus": "nadir_element",
+    "komur": "yakit"
+  },
+  "kaynaklar": [
+    {
+      "tip": "bereketli_ova",
+      "ad": "Bereketli Ova",
+      "gorunurluk": "acik",
+      "hedef_kara_orani": 0.14,
+      "miktar_araligi": [2, 5],
+      "tercih_arazi": ["ova"],
+      "tercih_kayac": ["los", "aluvyon", "kirectasi", "seyl_kil"],
+      "min_nem": 0.30,
+      "min_sicaklik": 0.34,
+      "max_yukseklik": 0.36,
+      "nehir_bonusu": 0.40
+    },
+    {
+      "tip": "balikcilik",
+      "ad": "Balıkçılık",
+      "gorunurluk": "acik",
+      "hedef_kara_orani": 0.16,
+      "miktar_araligi": [2, 5],
+      "zorunlu_su_kenari": true,
+      "tercih_arazi": ["su", "ova", "bataklik"],
+      "tercih_kayac": ["aluvyon", "kirectasi", "okyanus_kabugu"],
+      "nehir_bonusu": 0.30,
+      "kiyi_bonusu": 0.55
+    },
+    {
+      "tip": "kereste",
+      "ad": "Kereste",
+      "gorunurluk": "acik",
+      "hedef_kara_orani": 0.20,
+      "miktar_araligi": [2, 5],
+      "tercih_arazi": ["orman"],
+      "tercih_kayac": ["seyl_kil", "aluvyon", "gnays_sist", "andezit"],
+      "min_nem": 0.48,
+      "min_sicaklik": 0.24,
+      "max_yukseklik": 0.52
+    },
+    {
+      "tip": "tas_ocagi",
+      "ad": "Taş Ocağı",
+      "gorunurluk": "acik",
+      "hedef_kara_orani": 0.17,
+      "miktar_araligi": [2, 5],
+      "tercih_arazi": ["tepe", "dag"],
+      "tercih_kayac": ["granit", "mermer", "kirectasi", "obsidyen_tuf", "bazalt", "kumtasi"],
+      "min_yukseklik": 0.18
+    },
+    {
+      "tip": "demir",
+      "ad": "Demir Cevheri",
+      "gorunurluk": "gizli",
+      "hedef_kara_orani": 0.13,
+      "miktar_araligi": [1, 5],
+      "tercih_arazi": ["tepe", "dag", "step"],
+      "tercih_kayac": ["granit", "andezit", "bazalt", "gnays_sist", "kuvarsit"],
+      "min_yukseklik": 0.22
+    },
+    {
+      "tip": "tuz",
+      "ad": "Tuz Yatağı",
+      "gorunurluk": "gizli",
+      "hedef_kara_orani": 0.10,
+      "miktar_araligi": [1, 5],
+      "tercih_arazi": ["step", "ova", "bataklik"],
+      "tercih_kayac": ["evaporit", "kirectasi"],
+      "max_nem": 0.38,
+      "kiyi_bonusu": 0.25
+    },
+    {
+      "tip": "gumus",
+      "ad": "Gümüş ve Nadir Damar",
+      "gorunurluk": "gizli",
+      "hedef_kara_orani": 0.07,
+      "miktar_araligi": [1, 4],
+      "tercih_arazi": ["dag", "tepe"],
+      "tercih_kayac": ["andezit", "obsidyen_tuf", "kuvarsit", "granit"],
+      "min_yukseklik": 0.34,
+      "volkanik_bonus": 0.45
+    },
+    {
+      "tip": "komur",
+      "ad": "Kömür Havzası",
+      "gorunurluk": "gizli",
+      "hedef_kara_orani": 0.11,
+      "miktar_araligi": [1, 5],
+      "tercih_arazi": ["tepe", "bataklik", "orman"],
+      "tercih_kayac": ["komur_damari", "seyl_kil", "kumtasi"],
+      "min_nem": 0.35
+    }
+  ]
+}

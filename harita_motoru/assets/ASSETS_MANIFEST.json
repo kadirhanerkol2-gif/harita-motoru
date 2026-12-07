@@ -1,0 +1,891 @@
+{
+  "surum": "1.6.0",
+  "lisans": "Özgün Proje Üretimi (Harita Motoru v1.5.0 yerel varlıkları, çalışma anında ağ erişimi gerektirmez)",
+  "dokular": [
+    {
+      "ad": "parchment_paper",
+      "dosya": "textures/parchment_paper.png",
+      "boyut": "1024x1024",
+      "aciklama": "Eskimiş 17. yüzyıl parşömen kâğıdı dokusu",
+      "kaynak": "Proje içi özgün suluboya üretimi",
+      "lisans": "Özgün / CC0-uyumlu",
+      "kenar_farki_lr": 2.66,
+      "kenar_farki_tb": 3.65
+    },
+    {
+      "ad": "grass_meadow",
+      "dosya": "textures/grass_meadow.png",
+      "boyut": "1024x1024",
+      "aciklama": "Suluboya verimli çayır ve ova zemini",
+      "kaynak": "Proje içi özgün suluboya üretimi",
+      "lisans": "Özgün / CC0-uyumlu",
+      "kenar_farki_lr": 4.42,
+      "kenar_farki_tb": 5.59
+    },
+    {
+      "ad": "farmland_plains",
+      "dosya": "textures/farmland_plains.png",
+      "boyut": "1024x1024",
+      "aciklama": "Suluboya sürülmüş tarım ovası ve tarla şeritleri",
+      "kaynak": "Proje içi özgün suluboya üretimi",
+      "lisans": "Özgün / CC0-uyumlu",
+      "kenar_farki_lr": 10.67,
+      "kenar_farki_tb": 7.26
+    },
+    {
+      "ad": "desert_dunes",
+      "dosya": "textures/desert_dunes.png",
+      "boyut": "1024x1024",
+      "aciklama": "Suluboya ve mürekkep kumul çölü dokusu",
+      "kaynak": "Proje içi özgün suluboya üretimi",
+      "lisans": "Özgün / CC0-uyumlu",
+      "kenar_farki_lr": 4.74,
+      "kenar_farki_tb": 8.02
+    },
+    {
+      "ad": "dry_steppe",
+      "dosya": "textures/dry_steppe.png",
+      "boyut": "1024x1024",
+      "aciklama": "Suluboya kurak bozkır ve çatlak toprak",
+      "kaynak": "Proje içi özgün suluboya üretimi",
+      "lisans": "Özgün / CC0-uyumlu",
+      "kenar_farki_lr": 5.93,
+      "kenar_farki_tb": 6.64
+    },
+    {
+      "ad": "forest_floor",
+      "dosya": "textures/forest_floor.png",
+      "boyut": "1024x1024",
+      "aciklama": "Suluboya derin orman zemini ve yosunlu örtü",
+      "kaynak": "Proje içi özgün suluboya üretimi",
+      "lisans": "Özgün / CC0-uyumlu",
+      "kenar_farki_lr": 7.39,
+      "kenar_farki_tb": 9.23
+    },
+    {
+      "ad": "swamp_marsh",
+      "dosya": "textures/swamp_marsh.png",
+      "boyut": "1024x1024",
+      "aciklama": "Suluboya bataklık, yosunlu adacıklar ve durgun sular",
+      "kaynak": "Proje içi özgün suluboya üretimi",
+      "lisans": "Özgün / CC0-uyumlu",
+      "kenar_farki_lr": 8.03,
+      "kenar_farki_tb": 9.82
+    },
+    {
+      "ad": "tundra_snow",
+      "dosya": "textures/tundra_snow.png",
+      "boyut": "1024x1024",
+      "aciklama": "Suluboya donmuş tundra, liken ve kar örtüsü",
+      "kaynak": "Proje içi özgün suluboya üretimi",
+      "lisans": "Özgün / CC0-uyumlu",
+      "kenar_farki_lr": 3.11,
+      "kenar_farki_tb": 5.62
+    },
+    {
+      "ad": "rock_mountain",
+      "dosya": "textures/rock_mountain.png",
+      "boyut": "1024x1024",
+      "aciklama": "Suluboya ve mürekkep dağ kayası ve yamaç",
+      "kaynak": "Proje içi özgün suluboya üretimi",
+      "lisans": "Özgün / CC0-uyumlu",
+      "kenar_farki_lr": 11.13,
+      "kenar_farki_tb": 12.07
+    },
+    {
+      "ad": "volcanic_ash",
+      "dosya": "textures/volcanic_ash.png",
+      "boyut": "1024x1024",
+      "aciklama": "Suluboya volkanik kül ve soğumuş bazalt kabuğu",
+      "kaynak": "Proje içi özgün suluboya üretimi",
+      "lisans": "Özgün / CC0-uyumlu",
+      "kenar_farki_lr": 6.09,
+      "kenar_farki_tb": 8.12
+    },
+    {
+      "ad": "ocean_water",
+      "dosya": "textures/ocean_water.png",
+      "boyut": "1024x1024",
+      "aciklama": "Suluboya parşömen deniz ve sığ-derin ton zemini",
+      "kaynak": "Proje içi özgün suluboya üretimi",
+      "lisans": "Özgün / CC0-uyumlu",
+      "kenar_farki_lr": 4.62,
+      "kenar_farki_tb": 5.54
+    },
+    {
+      "ad": "anom_phosphor",
+      "dosya": "textures/anom_phosphor.png",
+      "boyut": "1024x1024",
+      "aciklama": "Fantastik: Mistik fosforlu koru zemini",
+      "kaynak": "Proje içi özgün suluboya üretimi",
+      "lisans": "Özgün / CC0-uyumlu",
+      "kenar_farki_lr": 7.01,
+      "kenar_farki_tb": 9.09
+    },
+    {
+      "ad": "anom_obsidian",
+      "dosya": "textures/anom_obsidian.png",
+      "boyut": "1024x1024",
+      "aciklama": "Fantastik: Obsidyen ayna platosu dokusu",
+      "kaynak": "Proje içi özgün suluboya üretimi",
+      "lisans": "Özgün / CC0-uyumlu",
+      "kenar_farki_lr": 8.07,
+      "kenar_farki_tb": 7.54
+    },
+    {
+      "ad": "anom_geyser",
+      "dosya": "textures/anom_geyser.png",
+      "boyut": "1024x1024",
+      "aciklama": "Fantastik: Jeotermal gayzer traverten ve havuzları",
+      "kaynak": "Proje içi özgün suluboya üretimi",
+      "lisans": "Özgün / CC0-uyumlu",
+      "kenar_farki_lr": 5.63,
+      "kenar_farki_tb": 6.74
+    },
+    {
+      "ad": "anom_crimson",
+      "dosya": "textures/anom_crimson.png",
+      "boyut": "1024x1024",
+      "aciklama": "Fantastik: Kızıl demir oksitli bozkır dokusu",
+      "kaynak": "Proje içi özgün suluboya üretimi",
+      "lisans": "Özgün / CC0-uyumlu",
+      "kenar_farki_lr": 5.62,
+      "kenar_farki_tb": 8.59
+    },
+    {
+      "ad": "anom_amber",
+      "dosya": "textures/anom_amber.png",
+      "boyut": "1024x1024",
+      "aciklama": "Fantastik: Altın kehribar reçine ormanı zemini",
+      "kaynak": "Proje içi özgün suluboya üretimi",
+      "lisans": "Özgün / CC0-uyumlu",
+      "kenar_farki_lr": 9.1,
+      "kenar_farki_tb": 12.34
+    },
+    {
+      "ad": "anom_canyon",
+      "dosya": "textures/anom_canyon.png",
+      "boyut": "1024x1024",
+      "aciklama": "Fantastik: Katmanlı kızıl kumtaşı kanyon kayası",
+      "kaynak": "Proje içi özgün suluboya üretimi",
+      "lisans": "Özgün / CC0-uyumlu",
+      "kenar_farki_lr": 9.72,
+      "kenar_farki_tb": 13.05
+    },
+    {
+      "ad": "ecotone_savanna_woodland",
+      "dosya": "textures/ecotone_savanna_woodland.png",
+      "boyut": "1024x1024",
+      "aciklama": "Ekoton: Seyrek orman / ağaçlı çayır (v1.6)",
+      "kaynak": "Proje içi özgün suluboya üretimi (v1.6.0)",
+      "lisans": "Özgün / CC0-uyumlu"
+    },
+    {
+      "ad": "ecotone_scrubland",
+      "dosya": "textures/ecotone_scrubland.png",
+      "boyut": "1024x1024",
+      "aciklama": "Ekoton: Çalılık ve maki geçiş dokusu (v1.6)",
+      "kaynak": "Proje içi özgün suluboya üretimi (v1.6.0)",
+      "lisans": "Özgün / CC0-uyumlu"
+    },
+    {
+      "ad": "ecotone_dry_meadow",
+      "dosya": "textures/ecotone_dry_meadow.png",
+      "boyut": "1024x1024",
+      "aciklama": "Ekoton: Kuru çayır geçiş dokusu (v1.6)",
+      "kaynak": "Proje içi özgün suluboya üretimi (v1.6.0)",
+      "lisans": "Özgün / CC0-uyumlu"
+    },
+    {
+      "ad": "ecotone_rocky_foothill",
+      "dosya": "textures/ecotone_rocky_foothill.png",
+      "boyut": "1024x1024",
+      "aciklama": "Ekoton: Taşlı yamaç ve dağ önü geçiş dokusu (v1.6)",
+      "kaynak": "Proje içi özgün suluboya üretimi (v1.6.0)",
+      "lisans": "Özgün / CC0-uyumlu"
+    },
+    {
+      "ad": "ecotone_coastal_dune",
+      "dosya": "textures/ecotone_coastal_dune.png",
+      "boyut": "1024x1024",
+      "aciklama": "Ekoton: Kıyı kumulu ve tuzla geçiş dokusu (v1.6)",
+      "kaynak": "Proje içi özgün suluboya üretimi (v1.6.0)",
+      "lisans": "Özgün / CC0-uyumlu"
+    },
+    {
+      "ad": "ecotone_reed_margin",
+      "dosya": "textures/ecotone_reed_margin.png",
+      "boyut": "1024x1024",
+      "aciklama": "Ekoton: Sazlık ve ıslak çayır kenarı dokusu (v1.6)",
+      "kaynak": "Proje içi özgün suluboya üretimi (v1.6.0)",
+      "lisans": "Özgün / CC0-uyumlu"
+    },
+    {
+      "ad": "ecotone_forest_edge",
+      "dosya": "textures/ecotone_forest_edge.png",
+      "boyut": "1024x1024",
+      "aciklama": "Ekoton: Orman kenarı ve açıklık geçiş dokusu (v1.6)",
+      "kaynak": "Proje içi özgün suluboya üretimi (v1.6.0)",
+      "lisans": "Özgün / CC0-uyumlu"
+    },
+    {
+      "ad": "grass_meadow_v2",
+      "dosya": "textures/grass_meadow_v2.png",
+      "boyut": "1024x1024",
+      "aciklama": "Çayır zemini 2. suluboya varyantı (v1.6)",
+      "kaynak": "Proje içi özgün suluboya üretimi (v1.6.0)",
+      "lisans": "Özgün / CC0-uyumlu"
+    },
+    {
+      "ad": "desert_dunes_v2",
+      "dosya": "textures/desert_dunes_v2.png",
+      "boyut": "1024x1024",
+      "aciklama": "Kumul çölü 2. suluboya varyantı (v1.6)",
+      "kaynak": "Proje içi özgün suluboya üretimi (v1.6.0)",
+      "lisans": "Özgün / CC0-uyumlu"
+    },
+    {
+      "ad": "forest_floor_v2",
+      "dosya": "textures/forest_floor_v2.png",
+      "boyut": "1024x1024",
+      "aciklama": "Orman zemini 2. suluboya varyantı (v1.6)",
+      "kaynak": "Proje içi özgün suluboya üretimi (v1.6.0)",
+      "lisans": "Özgün / CC0-uyumlu"
+    },
+    {
+      "ad": "dry_steppe_v2",
+      "dosya": "textures/dry_steppe_v2.png",
+      "boyut": "1024x1024",
+      "aciklama": "Kurak bozkır 2. suluboya varyantı (v1.6)",
+      "kaynak": "Proje içi özgün suluboya üretimi (v1.6.0)",
+      "lisans": "Özgün / CC0-uyumlu"
+    },
+    {
+      "ad": "tundra_snow_v2",
+      "dosya": "textures/tundra_snow_v2.png",
+      "boyut": "1024x1024",
+      "aciklama": "Tundra/kar 2. suluboya varyantı (v1.6)",
+      "kaynak": "Proje içi özgün suluboya üretimi (v1.6.0)",
+      "lisans": "Özgün / CC0-uyumlu"
+    },
+    {
+      "ad": "rock_mountain_v2",
+      "dosya": "textures/rock_mountain_v2.png",
+      "boyut": "1024x1024",
+      "aciklama": "Dağ kayası 2. suluboya varyantı (v1.6)",
+      "kaynak": "Proje içi özgün suluboya üretimi (v1.6.0)",
+      "lisans": "Özgün / CC0-uyumlu"
+    },
+    {
+      "ad": "ocean_water_v2",
+      "dosya": "textures/ocean_water_v2.png",
+      "boyut": "1024x1024",
+      "aciklama": "Parşömen deniz 2. suluboya varyantı (v1.6)",
+      "kaynak": "Proje içi özgün suluboya üretimi (v1.6.0)",
+      "lisans": "Özgün / CC0-uyumlu"
+    }
+  ],
+  "simgeler": [
+    {
+      "kategori": "conifer",
+      "dosya": "icons/conifer/conifer_01.png",
+      "boyut": "127x298",
+      "aciklama": "El çizimi iğne yapraklı çam ağaçları (9 varyant)",
+      "kaynak": "Proje içi özgün mürekkep+suluboya üretimi",
+      "lisans": "Özgün / CC0-uyumlu"
+    },
+    {
+      "kategori": "conifer",
+      "dosya": "icons/conifer/conifer_02.png",
+      "boyut": "177x254",
+      "aciklama": "El çizimi iğne yapraklı çam ağaçları (9 varyant)",
+      "kaynak": "Proje içi özgün mürekkep+suluboya üretimi",
+      "lisans": "Özgün / CC0-uyumlu"
+    },
+    {
+      "kategori": "conifer",
+      "dosya": "icons/conifer/conifer_03.png",
+      "boyut": "180x290",
+      "aciklama": "El çizimi iğne yapraklı çam ağaçları (9 varyant)",
+      "kaynak": "Proje içi özgün mürekkep+suluboya üretimi",
+      "lisans": "Özgün / CC0-uyumlu"
+    },
+    {
+      "kategori": "conifer",
+      "dosya": "icons/conifer/conifer_04.png",
+      "boyut": "260x295",
+      "aciklama": "El çizimi iğne yapraklı çam ağaçları (9 varyant)",
+      "kaynak": "Proje içi özgün mürekkep+suluboya üretimi",
+      "lisans": "Özgün / CC0-uyumlu"
+    },
+    {
+      "kategori": "conifer",
+      "dosya": "icons/conifer/conifer_05.png",
+      "boyut": "187x301",
+      "aciklama": "El çizimi iğne yapraklı çam ağaçları (9 varyant)",
+      "kaynak": "Proje içi özgün mürekkep+suluboya üretimi",
+      "lisans": "Özgün / CC0-uyumlu"
+    },
+    {
+      "kategori": "conifer",
+      "dosya": "icons/conifer/conifer_06.png",
+      "boyut": "196x296",
+      "aciklama": "El çizimi iğne yapraklı çam ağaçları (9 varyant)",
+      "kaynak": "Proje içi özgün mürekkep+suluboya üretimi",
+      "lisans": "Özgün / CC0-uyumlu"
+    },
+    {
+      "kategori": "conifer",
+      "dosya": "icons/conifer/conifer_07.png",
+      "boyut": "148x291",
+      "aciklama": "El çizimi iğne yapraklı çam ağaçları (9 varyant)",
+      "kaynak": "Proje içi özgün mürekkep+suluboya üretimi",
+      "lisans": "Özgün / CC0-uyumlu"
+    },
+    {
+      "kategori": "conifer",
+      "dosya": "icons/conifer/conifer_08.png",
+      "boyut": "228x271",
+      "aciklama": "El çizimi iğne yapraklı çam ağaçları (9 varyant)",
+      "kaynak": "Proje içi özgün mürekkep+suluboya üretimi",
+      "lisans": "Özgün / CC0-uyumlu"
+    },
+    {
+      "kategori": "conifer",
+      "dosya": "icons/conifer/conifer_09.png",
+      "boyut": "166x309",
+      "aciklama": "El çizimi iğne yapraklı çam ağaçları (9 varyant)",
+      "kaynak": "Proje içi özgün mürekkep+suluboya üretimi",
+      "lisans": "Özgün / CC0-uyumlu"
+    },
+    {
+      "kategori": "deciduous",
+      "dosya": "icons/deciduous/deciduous_01.png",
+      "boyut": "222x260",
+      "aciklama": "El çizimi yaprak döken meşe/koru ağaçları (9 varyant)",
+      "kaynak": "Proje içi özgün mürekkep+suluboya üretimi",
+      "lisans": "Özgün / CC0-uyumlu"
+    },
+    {
+      "kategori": "deciduous",
+      "dosya": "icons/deciduous/deciduous_02.png",
+      "boyut": "260x253",
+      "aciklama": "El çizimi yaprak döken meşe/koru ağaçları (9 varyant)",
+      "kaynak": "Proje içi özgün mürekkep+suluboya üretimi",
+      "lisans": "Özgün / CC0-uyumlu"
+    },
+    {
+      "kategori": "deciduous",
+      "dosya": "icons/deciduous/deciduous_03.png",
+      "boyut": "295x271",
+      "aciklama": "El çizimi yaprak döken meşe/koru ağaçları (9 varyant)",
+      "kaynak": "Proje içi özgün mürekkep+suluboya üretimi",
+      "lisans": "Özgün / CC0-uyumlu"
+    },
+    {
+      "kategori": "deciduous",
+      "dosya": "icons/deciduous/deciduous_04.png",
+      "boyut": "219x265",
+      "aciklama": "El çizimi yaprak döken meşe/koru ağaçları (9 varyant)",
+      "kaynak": "Proje içi özgün mürekkep+suluboya üretimi",
+      "lisans": "Özgün / CC0-uyumlu"
+    },
+    {
+      "kategori": "deciduous",
+      "dosya": "icons/deciduous/deciduous_05.png",
+      "boyut": "246x232",
+      "aciklama": "El çizimi yaprak döken meşe/koru ağaçları (9 varyant)",
+      "kaynak": "Proje içi özgün mürekkep+suluboya üretimi",
+      "lisans": "Özgün / CC0-uyumlu"
+    },
+    {
+      "kategori": "deciduous",
+      "dosya": "icons/deciduous/deciduous_06.png",
+      "boyut": "234x271",
+      "aciklama": "El çizimi yaprak döken meşe/koru ağaçları (9 varyant)",
+      "kaynak": "Proje içi özgün mürekkep+suluboya üretimi",
+      "lisans": "Özgün / CC0-uyumlu"
+    },
+    {
+      "kategori": "deciduous",
+      "dosya": "icons/deciduous/deciduous_07.png",
+      "boyut": "288x271",
+      "aciklama": "El çizimi yaprak döken meşe/koru ağaçları (9 varyant)",
+      "kaynak": "Proje içi özgün mürekkep+suluboya üretimi",
+      "lisans": "Özgün / CC0-uyumlu"
+    },
+    {
+      "kategori": "deciduous",
+      "dosya": "icons/deciduous/deciduous_08.png",
+      "boyut": "239x272",
+      "aciklama": "El çizimi yaprak döken meşe/koru ağaçları (9 varyant)",
+      "kaynak": "Proje içi özgün mürekkep+suluboya üretimi",
+      "lisans": "Özgün / CC0-uyumlu"
+    },
+    {
+      "kategori": "deciduous",
+      "dosya": "icons/deciduous/deciduous_09.png",
+      "boyut": "237x274",
+      "aciklama": "El çizimi yaprak döken meşe/koru ağaçları (9 varyant)",
+      "kaynak": "Proje içi özgün mürekkep+suluboya üretimi",
+      "lisans": "Özgün / CC0-uyumlu"
+    },
+    {
+      "kategori": "tropical",
+      "dosya": "icons/tropical/tropical_01.png",
+      "boyut": "222x271",
+      "aciklama": "El çizimi palmiye ve tropik orman kümeleri (9 varyant)",
+      "kaynak": "Proje içi özgün mürekkep+suluboya üretimi",
+      "lisans": "Özgün / CC0-uyumlu"
+    },
+    {
+      "kategori": "tropical",
+      "dosya": "icons/tropical/tropical_02.png",
+      "boyut": "297x262",
+      "aciklama": "El çizimi palmiye ve tropik orman kümeleri (9 varyant)",
+      "kaynak": "Proje içi özgün mürekkep+suluboya üretimi",
+      "lisans": "Özgün / CC0-uyumlu"
+    },
+    {
+      "kategori": "tropical",
+      "dosya": "icons/tropical/tropical_03.png",
+      "boyut": "280x279",
+      "aciklama": "El çizimi palmiye ve tropik orman kümeleri (9 varyant)",
+      "kaynak": "Proje içi özgün mürekkep+suluboya üretimi",
+      "lisans": "Özgün / CC0-uyumlu"
+    },
+    {
+      "kategori": "tropical",
+      "dosya": "icons/tropical/tropical_04.png",
+      "boyut": "286x272",
+      "aciklama": "El çizimi palmiye ve tropik orman kümeleri (9 varyant)",
+      "kaynak": "Proje içi özgün mürekkep+suluboya üretimi",
+      "lisans": "Özgün / CC0-uyumlu"
+    },
+    {
+      "kategori": "tropical",
+      "dosya": "icons/tropical/tropical_05.png",
+      "boyut": "292x264",
+      "aciklama": "El çizimi palmiye ve tropik orman kümeleri (9 varyant)",
+      "kaynak": "Proje içi özgün mürekkep+suluboya üretimi",
+      "lisans": "Özgün / CC0-uyumlu"
+    },
+    {
+      "kategori": "tropical",
+      "dosya": "icons/tropical/tropical_06.png",
+      "boyut": "259x289",
+      "aciklama": "El çizimi palmiye ve tropik orman kümeleri (9 varyant)",
+      "kaynak": "Proje içi özgün mürekkep+suluboya üretimi",
+      "lisans": "Özgün / CC0-uyumlu"
+    },
+    {
+      "kategori": "tropical",
+      "dosya": "icons/tropical/tropical_07.png",
+      "boyut": "290x284",
+      "aciklama": "El çizimi palmiye ve tropik orman kümeleri (9 varyant)",
+      "kaynak": "Proje içi özgün mürekkep+suluboya üretimi",
+      "lisans": "Özgün / CC0-uyumlu"
+    },
+    {
+      "kategori": "tropical",
+      "dosya": "icons/tropical/tropical_08.png",
+      "boyut": "299x268",
+      "aciklama": "El çizimi palmiye ve tropik orman kümeleri (9 varyant)",
+      "kaynak": "Proje içi özgün mürekkep+suluboya üretimi",
+      "lisans": "Özgün / CC0-uyumlu"
+    },
+    {
+      "kategori": "tropical",
+      "dosya": "icons/tropical/tropical_09.png",
+      "boyut": "287x293",
+      "aciklama": "El çizimi palmiye ve tropik orman kümeleri (9 varyant)",
+      "kaynak": "Proje içi özgün mürekkep+suluboya üretimi",
+      "lisans": "Özgün / CC0-uyumlu"
+    },
+    {
+      "kategori": "sakura",
+      "dosya": "icons/sakura/sakura_01.png",
+      "boyut": "310x274",
+      "aciklama": "El çizimi pembe çiçekli sakura ağaçları (9 varyant)",
+      "kaynak": "Proje içi özgün mürekkep+suluboya üretimi",
+      "lisans": "Özgün / CC0-uyumlu"
+    },
+    {
+      "kategori": "sakura",
+      "dosya": "icons/sakura/sakura_02.png",
+      "boyut": "272x263",
+      "aciklama": "El çizimi pembe çiçekli sakura ağaçları (9 varyant)",
+      "kaynak": "Proje içi özgün mürekkep+suluboya üretimi",
+      "lisans": "Özgün / CC0-uyumlu"
+    },
+    {
+      "kategori": "sakura",
+      "dosya": "icons/sakura/sakura_03.png",
+      "boyut": "215x285",
+      "aciklama": "El çizimi pembe çiçekli sakura ağaçları (9 varyant)",
+      "kaynak": "Proje içi özgün mürekkep+suluboya üretimi",
+      "lisans": "Özgün / CC0-uyumlu"
+    },
+    {
+      "kategori": "sakura",
+      "dosya": "icons/sakura/sakura_04.png",
+      "boyut": "281x273",
+      "aciklama": "El çizimi pembe çiçekli sakura ağaçları (9 varyant)",
+      "kaynak": "Proje içi özgün mürekkep+suluboya üretimi",
+      "lisans": "Özgün / CC0-uyumlu"
+    },
+    {
+      "kategori": "sakura",
+      "dosya": "icons/sakura/sakura_05.png",
+      "boyut": "326x281",
+      "aciklama": "El çizimi pembe çiçekli sakura ağaçları (9 varyant)",
+      "kaynak": "Proje içi özgün mürekkep+suluboya üretimi",
+      "lisans": "Özgün / CC0-uyumlu"
+    },
+    {
+      "kategori": "sakura",
+      "dosya": "icons/sakura/sakura_06.png",
+      "boyut": "255x259",
+      "aciklama": "El çizimi pembe çiçekli sakura ağaçları (9 varyant)",
+      "kaynak": "Proje içi özgün mürekkep+suluboya üretimi",
+      "lisans": "Özgün / CC0-uyumlu"
+    },
+    {
+      "kategori": "sakura",
+      "dosya": "icons/sakura/sakura_07.png",
+      "boyut": "236x289",
+      "aciklama": "El çizimi pembe çiçekli sakura ağaçları (9 varyant)",
+      "kaynak": "Proje içi özgün mürekkep+suluboya üretimi",
+      "lisans": "Özgün / CC0-uyumlu"
+    },
+    {
+      "kategori": "sakura",
+      "dosya": "icons/sakura/sakura_08.png",
+      "boyut": "310x257",
+      "aciklama": "El çizimi pembe çiçekli sakura ağaçları (9 varyant)",
+      "kaynak": "Proje içi özgün mürekkep+suluboya üretimi",
+      "lisans": "Özgün / CC0-uyumlu"
+    },
+    {
+      "kategori": "sakura",
+      "dosya": "icons/sakura/sakura_09.png",
+      "boyut": "284x269",
+      "aciklama": "El çizimi pembe çiçekli sakura ağaçları (9 varyant)",
+      "kaynak": "Proje içi özgün mürekkep+suluboya üretimi",
+      "lisans": "Özgün / CC0-uyumlu"
+    },
+    {
+      "kategori": "mountain",
+      "dosya": "icons/mountain/mountain_01.png",
+      "boyut": "319x238",
+      "aciklama": "El çizimi Tolkien/Wonderdraft dağ zirveleri (9 varyant)",
+      "kaynak": "Proje içi özgün mürekkep+suluboya üretimi",
+      "lisans": "Özgün / CC0-uyumlu"
+    },
+    {
+      "kategori": "mountain",
+      "dosya": "icons/mountain/mountain_02.png",
+      "boyut": "322x233",
+      "aciklama": "El çizimi Tolkien/Wonderdraft dağ zirveleri (9 varyant)",
+      "kaynak": "Proje içi özgün mürekkep+suluboya üretimi",
+      "lisans": "Özgün / CC0-uyumlu"
+    },
+    {
+      "kategori": "mountain",
+      "dosya": "icons/mountain/mountain_03.png",
+      "boyut": "323x229",
+      "aciklama": "El çizimi Tolkien/Wonderdraft dağ zirveleri (9 varyant)",
+      "kaynak": "Proje içi özgün mürekkep+suluboya üretimi",
+      "lisans": "Özgün / CC0-uyumlu"
+    },
+    {
+      "kategori": "mountain",
+      "dosya": "icons/mountain/mountain_04.png",
+      "boyut": "329x219",
+      "aciklama": "El çizimi Tolkien/Wonderdraft dağ zirveleri (9 varyant)",
+      "kaynak": "Proje içi özgün mürekkep+suluboya üretimi",
+      "lisans": "Özgün / CC0-uyumlu"
+    },
+    {
+      "kategori": "mountain",
+      "dosya": "icons/mountain/mountain_05.png",
+      "boyut": "329x198",
+      "aciklama": "El çizimi Tolkien/Wonderdraft dağ zirveleri (9 varyant)",
+      "kaynak": "Proje içi özgün mürekkep+suluboya üretimi",
+      "lisans": "Özgün / CC0-uyumlu"
+    },
+    {
+      "kategori": "mountain",
+      "dosya": "icons/mountain/mountain_06.png",
+      "boyut": "329x206",
+      "aciklama": "El çizimi Tolkien/Wonderdraft dağ zirveleri (9 varyant)",
+      "kaynak": "Proje içi özgün mürekkep+suluboya üretimi",
+      "lisans": "Özgün / CC0-uyumlu"
+    },
+    {
+      "kategori": "mountain",
+      "dosya": "icons/mountain/mountain_07.png",
+      "boyut": "328x212",
+      "aciklama": "El çizimi Tolkien/Wonderdraft dağ zirveleri (9 varyant)",
+      "kaynak": "Proje içi özgün mürekkep+suluboya üretimi",
+      "lisans": "Özgün / CC0-uyumlu"
+    },
+    {
+      "kategori": "mountain",
+      "dosya": "icons/mountain/mountain_08.png",
+      "boyut": "329x209",
+      "aciklama": "El çizimi Tolkien/Wonderdraft dağ zirveleri (9 varyant)",
+      "kaynak": "Proje içi özgün mürekkep+suluboya üretimi",
+      "lisans": "Özgün / CC0-uyumlu"
+    },
+    {
+      "kategori": "mountain",
+      "dosya": "icons/mountain/mountain_09.png",
+      "boyut": "329x222",
+      "aciklama": "El çizimi Tolkien/Wonderdraft dağ zirveleri (9 varyant)",
+      "kaynak": "Proje içi özgün mürekkep+suluboya üretimi",
+      "lisans": "Özgün / CC0-uyumlu"
+    },
+    {
+      "kategori": "hill",
+      "dosya": "icons/hill/hill_01.png",
+      "boyut": "305x130",
+      "aciklama": "El çizimi tepeler, volkan konileri ve kayalık/sazlıklar (3+3+3)",
+      "kaynak": "Proje içi özgün mürekkep+suluboya üretimi",
+      "lisans": "Özgün / CC0-uyumlu"
+    },
+    {
+      "kategori": "hill",
+      "dosya": "icons/hill/hill_02.png",
+      "boyut": "305x143",
+      "aciklama": "El çizimi tepeler, volkan konileri ve kayalık/sazlıklar (3+3+3)",
+      "kaynak": "Proje içi özgün mürekkep+suluboya üretimi",
+      "lisans": "Özgün / CC0-uyumlu"
+    },
+    {
+      "kategori": "hill",
+      "dosya": "icons/hill/hill_03.png",
+      "boyut": "299x140",
+      "aciklama": "El çizimi tepeler, volkan konileri ve kayalık/sazlıklar (3+3+3)",
+      "kaynak": "Proje içi özgün mürekkep+suluboya üretimi",
+      "lisans": "Özgün / CC0-uyumlu"
+    },
+    {
+      "kategori": "volcano",
+      "dosya": "icons/volcano/volcano_01.png",
+      "boyut": "305x274",
+      "aciklama": "El çizimi tepeler, volkan konileri ve kayalık/sazlıklar (3+3+3)",
+      "kaynak": "Proje içi özgün mürekkep+suluboya üretimi",
+      "lisans": "Özgün / CC0-uyumlu"
+    },
+    {
+      "kategori": "volcano",
+      "dosya": "icons/volcano/volcano_02.png",
+      "boyut": "307x282",
+      "aciklama": "El çizimi tepeler, volkan konileri ve kayalık/sazlıklar (3+3+3)",
+      "kaynak": "Proje içi özgün mürekkep+suluboya üretimi",
+      "lisans": "Özgün / CC0-uyumlu"
+    },
+    {
+      "kategori": "volcano",
+      "dosya": "icons/volcano/volcano_03.png",
+      "boyut": "307x279",
+      "aciklama": "El çizimi tepeler, volkan konileri ve kayalık/sazlıklar (3+3+3)",
+      "kaynak": "Proje içi özgün mürekkep+suluboya üretimi",
+      "lisans": "Özgün / CC0-uyumlu"
+    },
+    {
+      "kategori": "rock",
+      "dosya": "icons/rock/rock_01.png",
+      "boyut": "284x231",
+      "aciklama": "El çizimi tepeler, volkan konileri ve kayalık/sazlıklar (3+3+3)",
+      "kaynak": "Proje içi özgün mürekkep+suluboya üretimi",
+      "lisans": "Özgün / CC0-uyumlu"
+    },
+    {
+      "kategori": "rock",
+      "dosya": "icons/rock/rock_02.png",
+      "boyut": "287x189",
+      "aciklama": "El çizimi tepeler, volkan konileri ve kayalık/sazlıklar (3+3+3)",
+      "kaynak": "Proje içi özgün mürekkep+suluboya üretimi",
+      "lisans": "Özgün / CC0-uyumlu"
+    },
+    {
+      "kategori": "rock",
+      "dosya": "icons/rock/rock_03.png",
+      "boyut": "282x220",
+      "aciklama": "El çizimi tepeler, volkan konileri ve kayalık/sazlıklar (3+3+3)",
+      "kaynak": "Proje içi özgün mürekkep+suluboya üretimi",
+      "lisans": "Özgün / CC0-uyumlu"
+    },
+    {
+      "kategori": "anom_phosphor_ico",
+      "dosya": "icons/anom_phosphor_ico/anom_phosphor_ico_01.png",
+      "boyut": "257x283",
+      "aciklama": "El çizimi fantastik bölge simgeleri (3+3+3)",
+      "kaynak": "Proje içi özgün mürekkep+suluboya üretimi",
+      "lisans": "Özgün / CC0-uyumlu"
+    },
+    {
+      "kategori": "anom_phosphor_ico",
+      "dosya": "icons/anom_phosphor_ico/anom_phosphor_ico_02.png",
+      "boyut": "232x286",
+      "aciklama": "El çizimi fantastik bölge simgeleri (3+3+3)",
+      "kaynak": "Proje içi özgün mürekkep+suluboya üretimi",
+      "lisans": "Özgün / CC0-uyumlu"
+    },
+    {
+      "kategori": "anom_phosphor_ico",
+      "dosya": "icons/anom_phosphor_ico/anom_phosphor_ico_03.png",
+      "boyut": "239x281",
+      "aciklama": "El çizimi fantastik bölge simgeleri (3+3+3)",
+      "kaynak": "Proje içi özgün mürekkep+suluboya üretimi",
+      "lisans": "Özgün / CC0-uyumlu"
+    },
+    {
+      "kategori": "anom_crystal_geyser",
+      "dosya": "icons/anom_crystal_geyser/anom_crystal_geyser_01.png",
+      "boyut": "268x278",
+      "aciklama": "El çizimi fantastik bölge simgeleri (3+3+3)",
+      "kaynak": "Proje içi özgün mürekkep+suluboya üretimi",
+      "lisans": "Özgün / CC0-uyumlu"
+    },
+    {
+      "kategori": "anom_crystal_geyser",
+      "dosya": "icons/anom_crystal_geyser/anom_crystal_geyser_02.png",
+      "boyut": "264x282",
+      "aciklama": "El çizimi fantastik bölge simgeleri (3+3+3)",
+      "kaynak": "Proje içi özgün mürekkep+suluboya üretimi",
+      "lisans": "Özgün / CC0-uyumlu"
+    },
+    {
+      "kategori": "anom_crystal_geyser",
+      "dosya": "icons/anom_crystal_geyser/anom_crystal_geyser_03.png",
+      "boyut": "265x280",
+      "aciklama": "El çizimi fantastik bölge simgeleri (3+3+3)",
+      "kaynak": "Proje içi özgün mürekkep+suluboya üretimi",
+      "lisans": "Özgün / CC0-uyumlu"
+    },
+    {
+      "kategori": "anom_amber_canyon",
+      "dosya": "icons/anom_amber_canyon/anom_amber_canyon_01.png",
+      "boyut": "289x281",
+      "aciklama": "El çizimi fantastik bölge simgeleri (3+3+3)",
+      "kaynak": "Proje içi özgün mürekkep+suluboya üretimi",
+      "lisans": "Özgün / CC0-uyumlu"
+    },
+    {
+      "kategori": "anom_amber_canyon",
+      "dosya": "icons/anom_amber_canyon/anom_amber_canyon_02.png",
+      "boyut": "294x290",
+      "aciklama": "El çizimi fantastik bölge simgeleri (3+3+3)",
+      "kaynak": "Proje içi özgün mürekkep+suluboya üretimi",
+      "lisans": "Özgün / CC0-uyumlu"
+    },
+    {
+      "kategori": "anom_amber_canyon",
+      "dosya": "icons/anom_amber_canyon/anom_amber_canyon_03.png",
+      "boyut": "291x280",
+      "aciklama": "El çizimi fantastik bölge simgeleri (3+3+3)",
+      "kaynak": "Proje içi özgün mürekkep+suluboya üretimi",
+      "lisans": "Özgün / CC0-uyumlu"
+    },
+    {
+      "kategori": "hill",
+      "dosya": "icons/hill/hill_04.png",
+      "boyut": "310x121",
+      "aciklama": "Zemine oturan el çizimi tepe/höyük varyantı (v1.6)",
+      "kaynak": "Proje içi özgün mürekkep+suluboya üretimi (v1.6.0)",
+      "lisans": "Özgün / CC0-uyumlu"
+    },
+    {
+      "kategori": "hill",
+      "dosya": "icons/hill/hill_05.png",
+      "boyut": "316x128",
+      "aciklama": "Zemine oturan el çizimi tepe/höyük varyantı (v1.6)",
+      "kaynak": "Proje içi özgün mürekkep+suluboya üretimi (v1.6.0)",
+      "lisans": "Özgün / CC0-uyumlu"
+    },
+    {
+      "kategori": "hill",
+      "dosya": "icons/hill/hill_06.png",
+      "boyut": "320x122",
+      "aciklama": "Zemine oturan el çizimi tepe/höyük varyantı (v1.6)",
+      "kaynak": "Proje içi özgün mürekkep+suluboya üretimi (v1.6.0)",
+      "lisans": "Özgün / CC0-uyumlu"
+    },
+    {
+      "kategori": "hill",
+      "dosya": "icons/hill/hill_07.png",
+      "boyut": "296x126",
+      "aciklama": "Zemine oturan el çizimi tepe/höyük varyantı (v1.6)",
+      "kaynak": "Proje içi özgün mürekkep+suluboya üretimi (v1.6.0)",
+      "lisans": "Özgün / CC0-uyumlu"
+    },
+    {
+      "kategori": "hill",
+      "dosya": "icons/hill/hill_08.png",
+      "boyut": "313x153",
+      "aciklama": "Zemine oturan el çizimi tepe/höyük varyantı (v1.6)",
+      "kaynak": "Proje içi özgün mürekkep+suluboya üretimi (v1.6.0)",
+      "lisans": "Özgün / CC0-uyumlu"
+    },
+    {
+      "kategori": "hill",
+      "dosya": "icons/hill/hill_09.png",
+      "boyut": "310x117",
+      "aciklama": "Zemine oturan el çizimi tepe/höyük varyantı (v1.6)",
+      "kaynak": "Proje içi özgün mürekkep+suluboya üretimi (v1.6.0)",
+      "lisans": "Özgün / CC0-uyumlu"
+    },
+    {
+      "kategori": "hill",
+      "dosya": "icons/hill/hill_10.png",
+      "boyut": "309x144",
+      "aciklama": "Zemine oturan el çizimi tepe/höyük varyantı (v1.6)",
+      "kaynak": "Proje içi özgün mürekkep+suluboya üretimi (v1.6.0)",
+      "lisans": "Özgün / CC0-uyumlu"
+    },
+    {
+      "kategori": "hill",
+      "dosya": "icons/hill/hill_11.png",
+      "boyut": "329x150",
+      "aciklama": "Zemine oturan el çizimi tepe/höyük varyantı (v1.6)",
+      "kaynak": "Proje içi özgün mürekkep+suluboya üretimi (v1.6.0)",
+      "lisans": "Özgün / CC0-uyumlu"
+    },
+    {
+      "kategori": "hill",
+      "dosya": "icons/hill/hill_12.png",
+      "boyut": "293x112",
+      "aciklama": "Zemine oturan el çizimi tepe/höyük varyantı (v1.6)",
+      "kaynak": "Proje içi özgün mürekkep+suluboya üretimi (v1.6.0)",
+      "lisans": "Özgün / CC0-uyumlu"
+    }
+  ],
+  "malzeme_numaralari": {
+    "0": "ocean_water",
+    "1": "grass_meadow",
+    "2": "farmland_plains",
+    "3": "desert_dunes",
+    "4": "dry_steppe",
+    "5": "forest_floor",
+    "6": "swamp_marsh",
+    "7": "tundra_snow",
+    "8": "rock_mountain",
+    "9": "volcanic_ash",
+    "10": "anom_phosphor",
+    "11": "anom_obsidian",
+    "12": "anom_geyser",
+    "13": "anom_crimson",
+    "14": "anom_amber",
+    "15": "anom_canyon",
+    "16": "ecotone_savanna_woodland",
+    "17": "ecotone_scrubland",
+    "18": "ecotone_dry_meadow",
+    "19": "ecotone_rocky_foothill",
+    "20": "ecotone_coastal_dune",
+    "21": "ecotone_reed_margin",
+    "22": "ecotone_forest_edge"
+  }
+}
